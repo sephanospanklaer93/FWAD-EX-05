@@ -829,7 +829,13 @@ body {
 }
 ```
 OUTPUT:
+HOMEPAGE
 <img width="1442" height="672" alt="image" src="https://github.com/user-attachments/assets/7245fdcf-73b4-44e9-b68b-5d333d27fa84" />
-
+MENU
+<img width="1438" height="637" alt="image" src="https://github.com/user-attachments/assets/b5058e7d-3f07-407a-8b73-3ae9680a6e7f" />
+ADMINISTRATION
+<img width="1512" height="672" alt="image" src="https://github.com/user-attachments/assets/d86f8d8f-9740-4dd2-a839-eb481e39daf5" />
+CONTACT
+<img width="937" height="412" alt="image" src="https://github.com/user-attachments/assets/e6e9212d-9621-40bb-a8f2-85fe37b35b30" />
 RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
